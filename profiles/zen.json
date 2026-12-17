@@ -1,0 +1,18 @@
+{
+  "name": { "fr": "Taverne tranquille", "en": "Quiet tavern" },
+  "description": {
+    "fr": "Pas de loyer, pas de faillite, des clients qui attendent sans jamais se fâcher. Pour découvrir, ou pour jouer avec un enfant.",
+    "en": "No rent, no bankruptcy, guests who never get angry. To discover the game, or to play with a child."
+  },
+  "order": 4,
+  "extends": "classic",
+  "set": {
+    "guests.impatience": 0,
+    "guests.arrival_interval": 14,
+    "guests.group_max": 2,
+    "economy.rent": 0,
+    "economy.debt_limit": 100000,
+    "time.seconds_per_hour": 45,
+    "stations.prep_time": 0.7
+  }
+}

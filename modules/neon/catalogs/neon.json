@@ -1,0 +1,64 @@
+{
+  "name": { "fr": "Bar de mégapole", "en": "Megacity bar" },
+
+  "items": [
+    { "id": "synthbeer", "name": { "fr": "Bière de synthèse", "en": "Synthetic beer" }, "station": "ale", "price": 7, "cost": 1, "prep_time": 1, "shape": "can", "color": "#26e0d2" },
+    { "id": "fluo", "name": { "fr": "Cocktail fluo", "en": "Glow cocktail" }, "station": "wine", "price": 11, "cost": 2, "prep_time": 1.6, "shape": "glass", "color": "#ff3d8b" },
+    { "id": "ramen", "name": { "fr": "Ramen minute", "en": "Instant ramen" }, "station": "pot", "price": 16, "cost": 5, "prep_time": 4, "shape": "bowl", "color": "#f2a33a" },
+    { "id": "burger", "name": { "fr": "Burger imprimé", "en": "Printed burger" }, "station": "oven", "price": 20, "cost": 6, "prep_time": 6, "shape": "plate", "color": "#b8733a" }
+  ],
+
+  "folks": [
+    { "id": "courier", "name": { "fr": "Coursière", "en": "Courier" }, "weight": 5, "patience": 0.7, "tip": 0.8, "speed": 1.35,
+      "favorites": ["synthbeer", "ramen"], "names": ["Pixel", "Vega", "Nox", "Juno", "Rift", "Echo"],
+      "lines": [
+        { "fr": "J'ai onze minutes. Dix, maintenant.", "en": "I have eleven minutes. Ten, now." },
+        { "fr": "Mon vélo est plus intelligent que mon patron.", "en": "My bike is smarter than my boss." }
+      ],
+      "look": { "skin": ["#f0c8a0", "#a86f48", "#5f3d28"], "top": ["#e0622a", "#2a8fe0", "#d9d23a"], "bottom": ["#1c1f2c"], "hair": ["#ff3d8b", "#1e1a18", "#e8e8e8"], "hat": ["cap", "none"], "beard": false, "height": [0.95, 1.04], "strip": ["#26e0d2", "#f2e33a"] } },
+    { "id": "mechanic", "name": { "fr": "Mécano", "en": "Mechanic" }, "weight": 4, "patience": 1.2, "tip": 0.7, "speed": 0.95,
+      "favorites": ["synthbeer", "burger"], "names": ["Bolt", "Magda", "Torque", "Ines", "Rusty", "Ada"],
+      "lines": [
+        { "fr": "Votre lumière clignote. Je peux la réparer. Ou l'empirer.", "en": "Your light flickers. I can fix it. Or make it worse." },
+        { "fr": "Si ça fume, c'est que ça marche encore.", "en": "If it smokes, it still works." }
+      ],
+      "look": { "skin": ["#d9a074", "#8d5a3a", "#f0c8a0"], "top": ["#3d4457", "#5a4030"], "bottom": ["#2a2d3a"], "hair": ["#2e2018", "#9a9a9a"], "hat": ["cap", "none"], "beard": [true, false], "height": [0.98, 1.08], "visor": ["#f2a33a", "#26e0d2"] } },
+    { "id": "android", "name": { "fr": "Androïde", "en": "Android" }, "weight": 2.5, "min_reputation": 8, "patience": 1.8, "tip": 0.9, "speed": 1,
+      "favorites": ["fluo"], "names": ["Unité 7", "Alba-3", "Modèle K", "Sigma"],
+      "lines": [
+        { "fr": "Je ne peux pas boire. Je commande pour l'ambiance.", "en": "I cannot drink. I order for the atmosphere." },
+        { "fr": "Votre établissement est évalué à 3,7 étoiles. Je mentirai.", "en": "Your place is rated 3.7 stars. I will lie." }
+      ],
+      "look": { "skin": ["#c9d3e0", "#e6e9f0", "#8b95ab"], "top": ["#f0f2f7", "#2b3044"], "bottom": ["#3a4058"], "hair": ["#c9d3e0"], "hat": "antenna", "beard": false, "height": [1.0, 1.06], "strip": ["#26e0d2", "#7dff8a"], "visor": "#26e0d2" } },
+    { "id": "net_pirate", "name": { "fr": "Pirate du réseau", "en": "Net pirate" }, "weight": 2, "min_reputation": 20, "patience": 1.3, "tip": 1.5, "speed": 0.9,
+      "favorites": ["ramen", "fluo"], "names": ["Zéro", "Glitch", "Sable", "Ombre"],
+      "lines": [
+        { "fr": "Votre mot de passe est « taverne123 ». Je dis ça comme ça.", "en": "Your password is \"tavern123\". Just saying." },
+        { "fr": "Je n'étais pas là. D'ailleurs, je ne suis pas là.", "en": "I was not here. In fact, I am not here." }
+      ],
+      "look": { "skin": ["#f0c8a0", "#8d5a3a"], "top": ["#16182a", "#2a1440"], "bottom": ["#0f111c"], "hair": ["#26e0d2", "#7a3dff"], "hat": ["hood", "mohawk"], "beard": false, "height": [0.96, 1.05], "strip": ["#ff3d8b", "#7a3dff"], "visor": ["#ff3d8b", "#7dff8a"] } },
+    { "id": "executive", "name": { "fr": "Cadre de corpo", "en": "Corporate executive" }, "weight": 1.3, "min_reputation": 35, "patience": 0.5, "tip": 3, "speed": 1,
+      "favorites": ["fluo", "burger"], "names": ["M. Sterling", "Mme Vauban", "Dir. Okafor", "Mme Lindqvist"],
+      "lines": [
+        { "fr": "Nous pourrions racheter cet endroit. Nous allons y réfléchir. C'est fait.", "en": "We could buy this place. We will think about it. Done." },
+        { "fr": "Mettez ça sur la note du trimestre.", "en": "Put it on the quarterly bill." }
+      ],
+      "look": { "skin": ["#f5d5b5", "#a86f48"], "top": ["#12141f", "#e8e8ee"], "bottom": ["#12141f"], "hair": ["#1e1a18", "#c9c9d2"], "hat": "none", "beard": false, "height": [1.02, 1.1], "strip": "#f2e33a" } }
+  ],
+
+  "staff_names": ["Kira", "Dex", "Lumen", "Tao", "Nova", "Ivo"],
+  "staff_look": { "skin": ["#f0c8a0", "#c98e66", "#7a4c30"], "top": "#1c2033", "bottom": "#12141f", "hair": ["#26e0d2", "#ff3d8b", "#e8e8e8"], "hat": ["none", "cap"], "beard": false, "apron": "#26304f", "height": [0.97, 1.05], "strip": "#ff3d8b" },
+
+  "upgrades": [
+    { "id": "pumps", "name": { "fr": "Pompes surcadencées", "en": "Overclocked pumps" }, "help": { "fr": "Préparation 15 % plus rapide par niveau.", "en": "Preparation 15% faster per level." },
+      "cost": 55, "cost_growth": 1.8, "max": 3, "effects": [{ "type": "modifier", "param": "stations.prep_time", "mult": [0.85, 0.7, 0.55], "scope": "all" }] },
+    { "id": "printer", "name": { "fr": "Imprimante double buse", "en": "Dual nozzle printer" }, "help": { "fr": "Une portion de plus par préparation.", "en": "One more portion per preparation." },
+      "cost": 95, "cost_growth": 2, "max": 2, "effects": [{ "type": "modifier", "param": "stations.portions", "add": [1, 2], "scope": "all" }] },
+    { "id": "dj", "name": { "fr": "DJ automatique", "en": "Automatic DJ" }, "help": { "fr": "L'attente passe 12 % moins vite par niveau.", "en": "Waiting feels 12% shorter per level." },
+      "cost": 85, "cost_growth": 1.9, "max": 3, "effects": [{ "type": "modifier", "param": "guests.impatience", "mult": [0.88, 0.76, 0.64], "scope": "all" }] },
+    { "id": "hologram", "name": { "fr": "Enseigne holographique", "en": "Hologram sign" }, "help": { "fr": "12 % de groupes en plus par niveau.", "en": "12% more groups per level." },
+      "cost": 65, "cost_growth": 1.7, "max": 3, "effects": [{ "type": "modifier", "param": "guests.arrival_interval", "mult": [0.89, 0.8, 0.73], "scope": "all" }] },
+    { "id": "security", "name": { "fr": "Portier discret", "en": "Discreet doorman" }, "help": { "fr": "Les clients fâchés font 30 % moins de mauvaise publicité.", "en": "Angry guests do 30% less damage to your name." },
+      "cost": 70, "cost_growth": 1.8, "max": 2, "effects": [{ "type": "modifier", "param": "reputation.angry", "mult": [0.7, 0.45], "scope": "all" }] }
+  ]
+}

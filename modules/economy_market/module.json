@@ -1,0 +1,14 @@
+{
+  "id": "economy_market",
+  "version": "0.1.0",
+  "name": { "fr": "Économie : marché vivant", "en": "Economy: living market" },
+  "description": {
+    "fr": "Les prix bougent : chaque jour a ses modes, et un plat vendu trop souvent perd de la valeur.",
+    "en": "Prices move: every day has its trends, and a dish sold too often loses value."
+  },
+  "license": "MPL-2.0",
+  "requires": ["tavern"],
+  "provides": {
+    "economy": { "market": { "fr": "Marché vivant", "en": "Living market" } }
+  }
+}

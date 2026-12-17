@@ -1,0 +1,10 @@
+{
+  "id": "base",
+  "version": "0.1.0",
+  "name": { "fr": "Base", "en": "Base" },
+  "description": {
+    "fr": "Le joueur, le temps qui passe, l'expérience, le serveur et les réglages de chaque joueur.",
+    "en": "The player, the passing of time, experience, the server and the personal settings of each player."
+  },
+  "license": "MPL-2.0"
+}

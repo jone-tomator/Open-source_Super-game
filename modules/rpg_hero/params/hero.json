@@ -1,0 +1,25 @@
+{
+  "category": { "fr": "RPG : héros", "en": "RPG: heroes" },
+  "params": [
+    { "key": "hero.allow_change", "type": "bool", "default": true,
+      "label": { "fr": "Changer de héros en cours de partie", "en": "Change hero while playing" }, "help": { "fr": "Rend aussi les points dépensés.", "en": "Also gives back the points spent." } },
+    { "key": "hero.points_per_level", "type": "number", "default": 1, "min": 0, "max": 20, "step": 0.5,
+      "label": { "fr": "Points de capacité par niveau", "en": "Ability points per level" } },
+    { "key": "hero.rank_step", "type": "integer", "default": 2, "min": 1, "max": 50,
+      "label": { "fr": "Niveaux entre deux rangs d'une capacité", "en": "Levels between two ranks of an ability" }, "help": { "fr": "2 : le rang 3 demande le niveau 5.", "en": "2: rank 3 needs level 5." } },
+    { "key": "hero.ultimate_step", "type": "integer", "default": 6, "min": 1, "max": 50,
+      "label": { "fr": "Niveaux entre deux rangs de l'ultime", "en": "Levels between two ranks of the ultimate" }, "help": { "fr": "6 : niveaux 6, 12 et 18.", "en": "6: levels 6, 12 and 18." } },
+    { "key": "hero.power", "type": "number", "default": 1, "min": 0, "max": 20, "step": 0.1, "label": { "fr": "Puissance des capacités (×)", "en": "Ability power (×)" } },
+    { "key": "hero.cooldown", "type": "number", "default": 1, "min": 0, "max": 10, "step": 0.05, "label": { "fr": "Temps de recharge (×)", "en": "Cooldowns (×)" } },
+    { "key": "hero.mana_cost", "type": "number", "default": 1, "min": 0, "max": 10, "step": 0.05, "label": { "fr": "Coût en mana (×)", "en": "Mana costs (×)" } },
+    { "key": "hero.mana_base", "type": "number", "default": 75, "min": 0, "max": 100000, "step": 5, "label": { "fr": "Mana de départ", "en": "Base mana" } },
+    { "key": "hero.mana_per_int", "type": "number", "default": 8, "min": 0, "max": 1000, "step": 0.5, "label": { "fr": "Mana par point d'intelligence", "en": "Mana per intelligence" } },
+    { "key": "hero.regen_base", "type": "number", "default": 1, "min": 0, "max": 1000, "step": 0.1, "unit": "/s", "label": { "fr": "Régénération de mana", "en": "Mana regeneration" } },
+    { "key": "hero.regen_per_int", "type": "number", "default": 0.07, "min": 0, "max": 100, "step": 0.01, "label": { "fr": "Régénération par point d'intelligence", "en": "Regeneration per intelligence" } },
+    { "key": "hero.attributes", "type": "number", "default": 1, "min": 0, "max": 20, "step": 0.1,
+      "label": { "fr": "Effet des attributs (×)", "en": "Effect of attributes (×)" }, "help": { "fr": "0 : seules les capacités comptent.", "en": "0: only abilities matter." } },
+    { "key": "hero.carry_per_str", "type": "number", "default": 0.03, "min": 0, "max": 1, "step": 0.005, "label": { "fr": "Plats portés par point de force", "en": "Dishes carried per strength" } },
+    { "key": "hero.speed_per_agi", "type": "number", "default": 0.003, "min": 0, "max": 0.1, "step": 0.001, "label": { "fr": "Vitesse par point d'agilité", "en": "Speed per agility" }, "help": { "fr": "0,003 : +3 % pour 10 points.", "en": "0.003: +3% for 10 points." } },
+    { "key": "hero.tip_per_int", "type": "number", "default": 0.008, "min": 0, "max": 1, "step": 0.001, "label": { "fr": "Pourboires par point d'intelligence", "en": "Tips per intelligence" } }
+  ]
+}

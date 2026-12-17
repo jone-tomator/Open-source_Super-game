@@ -1,0 +1,14 @@
+{
+  "name": { "fr": "Taverne des héros", "en": "Tavern of heroes" },
+  "description": {
+    "fr": "La même taverne avec un RPG façon MOBA : un héros, quatre capacités, du mana et une ultime au niveau 6.",
+    "en": "The same tavern with a MOBA-style RPG: a hero, four abilities, mana and an ultimate at level 6."
+  },
+  "order": 2,
+  "extends": "classic",
+  "set": {
+    "rpg.system": "hero",
+    "guests.arrival_interval": 8,
+    "guests.group_max": 4
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "neon",
+  "version": "0.1.0",
+  "name": { "fr": "Néon", "en": "Neon" },
+  "description": {
+    "fr": "Un bar de mégapole : décor, carte, clientèle et améliorations. Ce module ne contient pas une ligne de code, uniquement des données.",
+    "en": "A megacity bar: scenery, menu, guests and upgrades. This module does not contain a single line of code, only data."
+  },
+  "license": "MPL-2.0",
+  "requires": ["tavern"]
+}

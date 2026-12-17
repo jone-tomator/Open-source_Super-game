@@ -1,0 +1,17 @@
+{
+  "implants.title": { "fr": "Personnage", "en": "Character" },
+  "implants.attributes": { "fr": "Attributs : {points} point(s)", "en": "Attributes: {points} point(s)" },
+  "implants.perks": { "fr": "Talents : {points} point(s)", "en": "Perks: {points} point(s)" },
+  "implants.shop": { "fr": "Implants : charge {load} sur {capacity}, humanité {humanity}", "en": "Implants: load {load} of {capacity}, humanity {humanity}" },
+  "implants.add": { "fr": "Ajouter", "en": "Add" },
+  "implants.learn": { "fr": "Apprendre", "en": "Learn" },
+  "implants.install": { "fr": "Poser", "en": "Install" },
+  "implants.remove": { "fr": "Retirer", "en": "Remove" },
+  "implants.perk_help": { "fr": "{help} Demande {attribute} {requires}.", "en": "{help} Needs {attribute} {requires}." },
+  "implants.implant_help": { "fr": "{help} Charge {load}, humanité −{humanity}.", "en": "{help} Load {load}, humanity −{humanity}." },
+  "implants.installed": { "fr": "posé", "en": "installed" },
+  "implants.reset": { "fr": "Tout redistribuer", "en": "Redistribute everything" },
+  "implants.level": { "fr": "Niveau {level}", "en": "Level {level}" },
+  "implants.humanity": { "fr": "Humanité", "en": "Humanity" },
+  "implants.points": { "fr": "Points à dépenser (Tab)", "en": "Points to spend (Tab)" }
+}

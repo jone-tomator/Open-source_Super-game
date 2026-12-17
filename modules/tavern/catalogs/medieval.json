@@ -1,0 +1,66 @@
+{
+  "name": { "fr": "Auberge médiévale", "en": "Medieval inn" },
+
+  // "station" is the id of a station drawn on the map. "shape": mug, glass, bowl, plate, can.
+  "items": [
+    { "id": "ale", "name": { "fr": "Bière", "en": "Ale" }, "station": "ale", "price": 6, "cost": 1, "prep_time": 1.2, "shape": "mug", "color": "#d9932f" },
+    { "id": "wine", "name": { "fr": "Vin", "en": "Wine" }, "station": "wine", "price": 9, "cost": 2, "prep_time": 1.5, "shape": "glass", "color": "#7c1f33" },
+    { "id": "stew", "name": { "fr": "Ragoût", "en": "Stew" }, "station": "pot", "price": 14, "cost": 4, "prep_time": 4, "shape": "bowl", "color": "#8a4a22" },
+    { "id": "pie", "name": { "fr": "Tourte", "en": "Pie" }, "station": "oven", "price": 18, "cost": 5, "prep_time": 6, "shape": "plate", "color": "#c98b45" }
+  ],
+
+  "folks": [
+    { "id": "farmer", "name": { "fr": "Paysan", "en": "Farmer" }, "weight": 5, "patience": 1.2, "tip": 0.6, "speed": 0.95,
+      "favorites": ["ale", "stew"], "names": ["Gildas", "Perrine", "Anselme", "Odile", "Thibaut", "Maude", "Colin", "Jeanne"],
+      "lines": [
+        { "fr": "La moisson sera bonne cette année.", "en": "The harvest will be good this year." },
+        { "fr": "Mes chèvres mangent mieux que le bailli.", "en": "My goats eat better than the bailiff." }
+      ],
+      "look": { "skin": ["#f0c8a0", "#d9a074", "#8d5a3a"], "top": ["#7b6a3c", "#6d7a45", "#8a5a3a"], "bottom": ["#4a3a28", "#5a4a34"], "hair": ["#6b4423", "#c9a15a", "#2e2018"], "hat": ["straw", "none", "cap"], "beard": [true, false], "height": [0.94, 1.06] } },
+    { "id": "dwarf", "name": { "fr": "Nain", "en": "Dwarf" }, "weight": 3, "patience": 0.8, "tip": 1.1, "speed": 0.8,
+      "favorites": ["ale"], "names": ["Borin", "Dagna", "Thrain", "Hilda", "Grom", "Ragna"],
+      "lines": [
+        { "fr": "Une chope ? Non. Un tonneau.", "en": "A mug? No. A barrel." },
+        { "fr": "Vos plafonds sont trop hauts, ici.", "en": "Your ceilings are too high here." }
+      ],
+      "look": { "skin": ["#e8b48c", "#c98e66"], "top": ["#7a2f22", "#39506b", "#6b5a2c"], "bottom": ["#3a2c20"], "hair": ["#b5522a", "#d9a441", "#4a2a18", "#9a9a9a"], "hat": ["helmet", "none"], "beard": true, "height": [0.68, 0.76], "width": 1.3 } },
+    { "id": "adventurer", "name": { "fr": "Aventurière", "en": "Adventurer" }, "weight": 3, "min_reputation": 8, "patience": 0.9, "tip": 1.3, "speed": 1.15,
+      "favorites": ["stew", "wine"], "names": ["Kael", "Yseult", "Ronan", "Mirabelle", "Tancrède", "Élowen"],
+      "lines": [
+        { "fr": "On a trouvé un dragon. Enfin, c'est lui qui nous a trouvés.", "en": "We found a dragon. Well, it found us." },
+        { "fr": "Quelqu'un a vu ma carte ? Non ? Tant pis.", "en": "Has anyone seen my map? No? Never mind." }
+      ],
+      "look": { "skin": ["#f0c8a0", "#a86f48", "#5f3d28"], "top": ["#3f5a3c", "#4a3a5e", "#5e2f2f"], "bottom": ["#2d2a2a", "#4a3626"], "hair": ["#1e1a18", "#8a3a1e", "#d9c08a"], "hat": ["hood", "none"], "beard": false, "height": [0.98, 1.1], "cape": ["#6b2230", "#2e4a5e", "#3c4a2a"] } },
+    { "id": "mage", "name": { "fr": "Mage", "en": "Mage" }, "weight": 1.5, "min_reputation": 20, "patience": 1.4, "tip": 1.6, "speed": 0.85,
+      "favorites": ["wine", "pie"], "names": ["Ambrosius", "Sélène", "Ptolomée", "Iris"],
+      "lines": [
+        { "fr": "Cette tourte existe dans trois dimensions. Quelle audace.", "en": "This pie exists in three dimensions. How bold." },
+        { "fr": "Le temps est relatif. Mon repas, moins.", "en": "Time is relative. My meal, less so." }
+      ],
+      "look": { "skin": ["#f0c8a0", "#8d5a3a"], "top": ["#3a2f7a", "#5a2f6b"], "bottom": ["#2a2258"], "hair": ["#e8e8e8", "#9a9aa8"], "hat": "wizard", "beard": [true, false], "height": [1.0, 1.08], "robe": true } },
+    { "id": "noble", "name": { "fr": "Noble", "en": "Noble" }, "weight": 1.2, "min_reputation": 35, "patience": 0.55, "tip": 3, "speed": 0.9,
+      "favorites": ["pie", "wine"], "names": ["Dame Aliénor", "Sire Godefroy", "Dame Béatrice", "Sire Enguerrand"],
+      "lines": [
+        { "fr": "Pittoresque. Tout à fait pittoresque.", "en": "Quaint. Quite quaint." },
+        { "fr": "Mon cuisinier pleurerait en goûtant ceci. De joie, peut-être.", "en": "My cook would cry tasting this. Of joy, perhaps." }
+      ],
+      "look": { "skin": ["#f5d5b5"], "top": ["#7a1f3a", "#1f3a7a", "#2f6b4a"], "bottom": ["#20182c"], "hair": ["#d9c08a", "#4a2a18"], "hat": ["feather", "crown"], "beard": false, "height": [1.0, 1.08], "cape": ["#b8923a", "#8a1f2f"] } }
+  ],
+
+  "staff_names": ["Margot", "Aubin", "Fantine", "Lubin", "Capucine", "Basile"],
+  "staff_look": { "skin": ["#f0c8a0", "#c98e66", "#7a4c30"], "top": "#e9dfc8", "bottom": "#4a2f20", "hair": ["#6b4423", "#1e1a18", "#b5522a"], "hat": ["scarf", "none"], "beard": false, "apron": "#b5482f", "height": [0.96, 1.04] },
+
+  // Effects use the same vocabulary everywhere: see docs/create-a-branch.md.
+  "upgrades": [
+    { "id": "taps", "name": { "fr": "Robinets en cuivre", "en": "Copper taps" }, "help": { "fr": "Préparation 15 % plus rapide par niveau.", "en": "Preparation 15% faster per level." },
+      "cost": 50, "cost_growth": 1.8, "max": 3, "effects": [{ "type": "modifier", "param": "stations.prep_time", "mult": [0.85, 0.7, 0.55], "scope": "all" }] },
+    { "id": "cauldron", "name": { "fr": "Grandes marmites", "en": "Large cauldrons" }, "help": { "fr": "Une portion de plus par préparation.", "en": "One more portion per preparation." },
+      "cost": 90, "cost_growth": 2, "max": 2, "effects": [{ "type": "modifier", "param": "stations.portions", "add": [1, 2], "scope": "all" }] },
+    { "id": "bard", "name": { "fr": "Barde à demeure", "en": "Resident bard" }, "help": { "fr": "L'attente passe 12 % moins vite par niveau.", "en": "Waiting feels 12% shorter per level." },
+      "cost": 80, "cost_growth": 1.9, "max": 3, "effects": [{ "type": "modifier", "param": "guests.impatience", "mult": [0.88, 0.76, 0.64], "scope": "all" }] },
+    { "id": "sign", "name": { "fr": "Enseigne peinte", "en": "Painted sign" }, "help": { "fr": "12 % de groupes en plus par niveau.", "en": "12% more groups per level." },
+      "cost": 60, "cost_growth": 1.7, "max": 3, "effects": [{ "type": "modifier", "param": "guests.arrival_interval", "mult": [0.89, 0.8, 0.73], "scope": "all" }] },
+    { "id": "belt", "name": { "fr": "Plateaux larges", "en": "Wide trays" }, "help": { "fr": "Tous les joueurs portent un plat de plus.", "en": "Every player carries one more dish." },
+      "cost": 75, "cost_growth": 2.2, "max": 2, "effects": [{ "type": "modifier", "param": "player.carry_slots", "add": [1, 2], "scope": "all" }] }
+  ]
+}

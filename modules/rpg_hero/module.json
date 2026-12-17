@@ -1,0 +1,14 @@
+{
+  "id": "rpg_hero",
+  "version": "0.1.0",
+  "name": { "fr": "RPG à héros", "en": "Hero RPG" },
+  "description": {
+    "fr": "Dans l'esprit des MOBA : on choisit un héros, trois attributs montent avec le niveau, quatre capacités coûtent du mana et ont un temps de recharge, la dernière est une ultime.",
+    "en": "In the spirit of MOBA games: pick a hero, three attributes grow with levels, four abilities cost mana and have cooldowns, the last one is an ultimate."
+  },
+  "license": "MPL-2.0",
+  "requires": ["base"],
+  "provides": {
+    "rpg": { "hero": { "fr": "Héros (style MOBA)", "en": "Heroes (MOBA style)" } }
+  }
+}

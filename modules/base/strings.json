@@ -1,0 +1,57 @@
+{
+  "slot.none": { "fr": "Aucun", "en": "None" },
+  "event.join": { "fr": "{name} arrive", "en": "{name} joined" },
+  "event.leave": { "fr": "{name} s'en va", "en": "{name} left" },
+  "event.level": { "fr": "Niveau {level} !", "en": "Level {level}!" },
+  "error.admin": { "fr": "Seul un administrateur peut changer les réglages du monde.", "en": "Only an administrator can change the settings of the world." },
+  "error.restart": { "fr": "« {name} » sera pris en compte à la prochaine partie.", "en": "\"{name}\" will apply to the next game." },
+
+  "branch.description": { "fr": "Fondée sur « {name} ». Réglages différents : {count}.", "en": "Based on \"{name}\". Different settings: {count}." },
+
+  "ui.subtitle": { "fr": "Un jeu que tout le monde peut changer", "en": "A game that anyone can change" },
+  "ui.branch": { "fr": "Choisissez une branche", "en": "Choose a branch" },
+  "ui.play": { "fr": "Jouer", "en": "Play" },
+  "ui.continue": { "fr": "Continuer la partie", "en": "Continue" },
+  "ui.new": { "fr": "Nouvelle partie", "en": "New game" },
+  "ui.join": { "fr": "Rejoindre", "en": "Join" },
+  "ui.address": { "fr": "adresse:port", "en": "address:port" },
+  "ui.name": { "fr": "Votre nom", "en": "Your name" },
+  "ui.settings": { "fr": "Paramètres", "en": "Settings" },
+  "ui.resume": { "fr": "Reprendre", "en": "Resume" },
+  "ui.menu": { "fr": "Menu principal", "en": "Main menu" },
+  "ui.quit": { "fr": "Quitter", "en": "Quit" },
+  "ui.credits": { "fr": "Crédits et licences", "en": "Credits and licences" },
+  "ui.credits_game": {
+    "fr": "Ce jeu appartient à celles et ceux qui le font. Vous pouvez y jouer, le copier, le modifier et le partager : le code et les données suivent la licence MPL 2.0, les images et les sons la licence CC BY-SA 4.0. Le code source accompagne chaque version publiée.",
+    "en": "This game belongs to the people who make it. You may play it, copy it, change it and share it: the code and the data follow the MPL 2.0 licence, pictures and sounds the CC BY-SA 4.0 licence. The source code comes with every published version."
+  },
+  "ui.credits_engine": { "fr": "Dessiné avec Godot Engine", "en": "Drawn with Godot Engine" },
+  "ui.credits_server": { "fr": "Règles et serveur : .NET", "en": "Rules and server: .NET" },
+  "ui.credits_server_text": {
+    "fr": "Copyright (c) .NET Foundation and Contributors, licence MIT. Les textes complets sont dans le dossier « licenses » des versions téléchargées.",
+    "en": "Copyright (c) .NET Foundation and Contributors, MIT licence. The complete texts are in the \"licenses\" folder of the downloadable versions."
+  },
+  "ui.credits_parts": { "fr": "Composants de Godot", "en": "Parts of Godot" },
+  "ui.close": { "fr": "Fermer", "en": "Close" },
+  "ui.buy": { "fr": "Acheter", "en": "Buy" },
+  "ui.search": { "fr": "Chercher un paramètre…", "en": "Search a setting…" },
+  "ui.all": { "fr": "Tous", "en": "All" },
+  "ui.reset": { "fr": "Valeur de la branche", "en": "Value of the branch" },
+  "ui.count": { "fr": "{shown} paramètres affichés sur {total}", "en": "{shown} of {total} settings shown" },
+  "ui.branch_name": { "fr": "Nom de votre branche", "en": "Name of your branch" },
+  "ui.create_branch": { "fr": "En faire une branche", "en": "Make it a branch" },
+  "ui.branch_created": { "fr": "« {name} » est maintenant une branche du menu principal.", "en": "\"{name}\" is now a branch of the main menu." },
+  "ui.branch_failed": { "fr": "Impossible d'écrire dans le dossier « profiles » du jeu.", "en": "Cannot write in the \"profiles\" folder of the game." },
+  "ui.says": { "fr": "« {text} »", "en": "“{text}”" },
+  "ui.locked": { "fr": "Les règles de ce monde appartiennent à son hôte. Vos réglages personnels restent modifiables.", "en": "The rules of this world belong to its host. You can still change your personal settings." },
+  "ui.restart": { "fr": "prochaine partie", "en": "next game" },
+  "ui.day": { "fr": "Jour {day}", "en": "Day {day}" },
+  "ui.loading": { "fr": "Démarrage du serveur…", "en": "Starting the server…" },
+  "ui.no_server": { "fr": "Le serveur de jeu est introuvable. Lancez : dotnet build", "en": "The game server was not found. Run: dotnet build" },
+  "ui.failed": { "fr": "Connexion impossible : {reason}", "en": "Cannot connect: {reason}" },
+  "ui.lost": { "fr": "Connexion perdue", "en": "Connection lost" },
+  "ui.keys": {
+    "fr": "ZQSD bouger · Maj courir · E utiliser · A vider une main · 1-4 pouvoirs · Tab personnage · G registre · T parler · Échap menu",
+    "en": "WASD move · Shift sprint · E use · Q empty a hand · 1-4 abilities · Tab character · G ledger · T chat · Esc menu"
+  }
+}

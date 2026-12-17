@@ -1,0 +1,11 @@
+{
+  "name": { "fr": "Taverne classique", "en": "Classic tavern" },
+  "description": {
+    "fr": "Une auberge médiévale, des clients qui ont soif, pas de pouvoirs. Le point de départ de toutes les autres branches.",
+    "en": "A medieval inn, thirsty guests, no powers. The starting point of every other branch."
+  },
+  "order": 1,
+
+  // Nothing here: this branch is made of the default values declared in modules/*/params.
+  "set": {}
+}

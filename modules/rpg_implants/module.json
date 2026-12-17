@@ -1,0 +1,14 @@
+{
+  "id": "rpg_implants",
+  "version": "0.1.0",
+  "name": { "fr": "RPG à implants", "en": "Implant RPG" },
+  "description": {
+    "fr": "Dans l'esprit des RPG cyberpunk : des attributs à répartir, des talents qu'ils débloquent, et des implants limités par la charge du corps et par l'humanité qui reste.",
+    "en": "In the spirit of cyberpunk RPGs: attributes to distribute, perks that they unlock, and implants limited by what the body can bear and by the humanity left."
+  },
+  "license": "MPL-2.0",
+  "requires": ["base"],
+  "provides": {
+    "rpg": { "implants": { "fr": "Implants (style cyberpunk)", "en": "Implants (cyberpunk style)" } }
+  }
+}

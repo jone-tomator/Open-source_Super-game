@@ -1,0 +1,29 @@
+{
+  "category": { "fr": "Taverne", "en": "Tavern" },
+  "params": [
+    { "key": "tavern.catalog", "type": "choice", "pack": "catalogs", "default": "medieval", "restart": true,
+      "label": { "fr": "Carte et clientèle", "en": "Menu and guests" },
+      "help": { "fr": "Les plats, les clients et les améliorations disponibles.", "en": "The dishes, guests and upgrades that exist." } },
+    { "key": "tavern.start_tables", "type": "integer", "default": 3, "min": 1, "max": 50,
+      "label": { "fr": "Tables au départ", "en": "Tables at the start" },
+      "help": { "fr": "Limité par le nombre de tables dessinées sur la carte.", "en": "Limited by the number of tables drawn on the map." } },
+    { "key": "tavern.table_cost", "type": "number", "default": 45, "min": 0, "max": 10000, "step": 5,
+      "label": { "fr": "Prix d'une table", "en": "Price of a table" },
+      "help": { "fr": "Prix de la première table achetée.", "en": "Price of the first table bought." } },
+    { "key": "tavern.table_cost_growth", "type": "number", "default": 1.35, "min": 1, "max": 5, "step": 0.05,
+      "label": { "fr": "Hausse du prix des tables", "en": "Table price growth" },
+      "help": { "fr": "Multiplie le prix après chaque achat.", "en": "Multiplies the price after each purchase." } },
+    { "key": "tavern.upgrade_cost", "type": "number", "default": 1, "min": 0, "max": 20, "step": 0.1,
+      "label": { "fr": "Prix des améliorations (×)", "en": "Upgrade prices (×)" },
+      "help": { "fr": "0 = gratuites.", "en": "0 = free." } },
+    { "key": "tavern.open_hour", "type": "number", "default": 17, "min": 0, "max": 47, "step": 0.5, "unit": "h",
+      "label": { "fr": "Heure d'ouverture", "en": "Opening hour" },
+      "help": { "fr": "Doit être après l'heure du réveil.", "en": "Must be after the wake-up hour." } },
+    { "key": "tavern.close_hour", "type": "number", "default": 25, "min": 0, "max": 47, "step": 0.5, "unit": "h",
+      "label": { "fr": "Heure de fermeture", "en": "Closing hour" },
+      "help": { "fr": "25 = une heure du matin. La journée finit quand le dernier client est parti.", "en": "25 = one in the morning. The day ends when the last guest has left." } },
+    { "key": "tavern.last_call", "type": "number", "default": 1, "min": 0, "max": 24, "step": 0.25, "unit": "h",
+      "label": { "fr": "Temps laissé après la fermeture", "en": "Time left after closing" },
+      "help": { "fr": "Ensuite, ceux qui attendent encore rentrent chez eux sans se fâcher.", "en": "After that, those who still wait go home without getting angry." } }
+  ]
+}

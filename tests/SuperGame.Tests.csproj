@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- No test framework to download: running this project runs the tests. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>SuperGame.Tests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../core/SuperGame.Core.csproj" />
+    <ProjectReference Include="../modules/SuperGame.Modules.csproj" />
+    <ProjectReference Include="../server/SuperGame.Server.csproj" />
+    <ProjectReference Include="../clients/bot/SuperGame.Bot.csproj" />
+  </ItemGroup>
+</Project>

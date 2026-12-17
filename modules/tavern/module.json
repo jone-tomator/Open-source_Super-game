@@ -1,0 +1,14 @@
+{
+  "id": "tavern",
+  "version": "0.1.0",
+  "name": { "fr": "La taverne", "en": "The tavern" },
+  "description": {
+    "fr": "La première activité du jeu : accueillir, servir, nettoyer, embaucher, agrandir.",
+    "en": "The first activity of the game: welcome, serve, clean, hire, expand."
+  },
+  "license": "MPL-2.0",
+  "requires": ["base"],
+  "provides": {
+    "activity": { "tavern": { "fr": "Taverne", "en": "Tavern" } }
+  }
+}

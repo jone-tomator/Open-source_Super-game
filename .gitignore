@@ -1,0 +1,18 @@
+# Build outputs
+artifacts/
+bin/
+obj/
+.vs/
+*.user
+
+# Godot
+.godot/
+*.translation
+/export/
+
+# Games in progress
+saves/
+
+# Private notes of each contributor, never published
+_prive/
+.claude/

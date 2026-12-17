@@ -1,0 +1,21 @@
+{
+  "name": { "fr": "Coup de feu", "en": "Rush hour" },
+  "description": {
+    "fr": "La branche des héros, mais la salle déborde, le loyer explose et personne n'attend. À plusieurs de préférence.",
+    "en": "The hero branch, but the room overflows, the rent explodes and nobody waits. Better with friends."
+  },
+  "order": 5,
+  "extends": "hero",
+  "set": {
+    "guests.arrival_interval": 4.5,
+    "guests.patience": 36,
+    "guests.mess": 0.95,
+    "tavern.start_tables": 5,
+    "economy.rent": 40,
+    "economy.rent_growth": 1.18,
+    "economy.debt_limit": 15,
+    "reputation.angry": 5,
+    "hero.cooldown": 0.6,
+    "xp.multiplier": 1.6
+  }
+}

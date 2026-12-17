@@ -1,0 +1,58 @@
+{
+  // "per_point": effects multiplied by the points invested above the starting value.
+  "attributes": [
+    { "id": "body", "name": { "fr": "Carrure", "en": "Build" }, "help": { "fr": "Porter plus de plats.", "en": "Carry more dishes." },
+      "per_point": [{ "type": "modifier", "param": "player.carry_slots", "add": 0.25 }] },
+    { "id": "reflex", "name": { "fr": "Réflexes", "en": "Reflexes" }, "help": { "fr": "Se déplacer plus vite.", "en": "Move faster." },
+      "per_point": [{ "type": "modifier", "param": "player.move_speed", "mult": 1.02 }] },
+    { "id": "tech", "name": { "fr": "Bricolage", "en": "Tinkering" }, "help": { "fr": "Préparer plus vite.", "en": "Prepare faster." },
+      "per_point": [{ "type": "modifier", "param": "stations.prep_time", "mult": 0.965 }] },
+    { "id": "mind", "name": { "fr": "Réseau", "en": "Network" }, "help": { "fr": "Recharger ses implants plus vite.", "en": "Recharge implants faster." },
+      "per_point": [{ "type": "modifier", "param": "implants.cooldown", "mult": 0.965 }] },
+    { "id": "cool", "name": { "fr": "Sang-froid", "en": "Composure" }, "help": { "fr": "De meilleurs pourboires.", "en": "Better tips." },
+      "per_point": [{ "type": "modifier", "param": "guests.tip", "mult": 1.05 }] }
+  ],
+
+  "perks": [
+    { "id": "armored_tray", "attribute": "body", "requires": 4, "max": 2, "name": { "fr": "Plateau blindé", "en": "Armoured tray" }, "help": { "fr": "Un plat de plus par rang.", "en": "One more dish per rank." },
+      "effects": [{ "type": "modifier", "param": "player.carry_slots", "add": [1, 2] }] },
+    { "id": "presence", "attribute": "body", "requires": 7, "max": 2, "name": { "fr": "Présence", "en": "Presence" }, "help": { "fr": "Un client fâché fait moins de bruit.", "en": "An angry guest makes less noise." },
+      "effects": [{ "type": "modifier", "param": "reputation.angry", "mult": [0.7, 0.45], "scope": "all" }] },
+    { "id": "slide", "attribute": "reflex", "requires": 4, "max": 3, "name": { "fr": "Glissade", "en": "Slide" }, "help": { "fr": "Course plus rapide.", "en": "Faster sprint." },
+      "effects": [{ "type": "modifier", "param": "player.sprint_mult", "add": [0.12, 0.24, 0.4] }] },
+    { "id": "long_arm", "attribute": "reflex", "requires": 7, "max": 2, "name": { "fr": "Réflexe de service", "en": "Service reflex" }, "help": { "fr": "Sert de plus loin.", "en": "Serves from further away." },
+      "effects": [{ "type": "modifier", "param": "player.reach", "add": [0.7, 1.4] }] },
+    { "id": "double_dose", "attribute": "tech", "requires": 5, "max": 2, "name": { "fr": "Double dose", "en": "Double dose" }, "help": { "fr": "Une portion de plus par préparation.", "en": "One more portion per preparation." },
+      "effects": [{ "type": "modifier", "param": "stations.portions", "add": [1, 2] }] },
+    { "id": "overclock", "attribute": "tech", "requires": 8, "max": 2, "name": { "fr": "Surcadençage", "en": "Overclock" }, "help": { "fr": "Les machines travaillent bien plus vite.", "en": "Machines work much faster." },
+      "effects": [{ "type": "modifier", "param": "stations.prep_time", "mult": [0.8, 0.6] }] },
+    { "id": "targeted_ads", "attribute": "mind", "requires": 4, "max": 2, "name": { "fr": "Publicité ciblée", "en": "Targeted ads" }, "help": { "fr": "Les groupes arrivent plus souvent.", "en": "Groups arrive more often." },
+      "effects": [{ "type": "modifier", "param": "guests.arrival_interval", "mult": [0.9, 0.8], "scope": "all" }] },
+    { "id": "loyalty", "attribute": "mind", "requires": 7, "max": 2, "name": { "fr": "Algorithme de fidélité", "en": "Loyalty algorithm" }, "help": { "fr": "Les clients recommandent plus souvent.", "en": "Guests order again more often." },
+      "effects": [{ "type": "modifier", "param": "guests.reorder", "add": [0.12, 0.25], "scope": "all" }] },
+    { "id": "smooth_talk", "attribute": "cool", "requires": 4, "max": 3, "name": { "fr": "Baratin", "en": "Smooth talk" }, "help": { "fr": "Pourboires en hausse.", "en": "Higher tips." },
+      "effects": [{ "type": "modifier", "param": "guests.tip", "mult": [1.2, 1.45, 1.75] }] },
+    { "id": "zen", "attribute": "cool", "requires": 7, "max": 2, "name": { "fr": "Zen communicatif", "en": "Contagious zen" }, "help": { "fr": "Toute la salle patiente mieux.", "en": "The whole room waits more calmly." },
+      "effects": [{ "type": "modifier", "param": "guests.impatience", "mult": [0.88, 0.75], "scope": "all" }] }
+  ],
+
+  // One implant per "slot" of the body. "load" is limited by the capacity, "humanity" comes back on removal.
+  "implants": [
+    { "id": "spring_legs", "slot": "legs", "price": 90, "load": 4, "humanity": 6, "name": { "fr": "Jambes à ressort", "en": "Spring legs" }, "help": { "fr": "Plus rapide, saute bien plus haut.", "en": "Faster, jumps much higher." },
+      "effects": [{ "type": "modifier", "param": "player.move_speed", "mult": 1.15 }, { "type": "modifier", "param": "player.jump_height", "add": 1 }] },
+    { "id": "cargo_arms", "slot": "arms", "price": 120, "load": 6, "humanity": 9, "name": { "fr": "Bras porteurs", "en": "Cargo arms" }, "help": { "fr": "Deux plats de plus.", "en": "Two more dishes." },
+      "effects": [{ "type": "modifier", "param": "player.carry_slots", "add": 2 }] },
+    { "id": "heat_fingers", "slot": "arms", "price": 100, "load": 5, "humanity": 7, "name": { "fr": "Doigts de cuisson", "en": "Heating fingers" }, "help": { "fr": "Préparation 25 % plus rapide.", "en": "Preparation 25% faster." },
+      "effects": [{ "type": "modifier", "param": "stations.prep_time", "mult": 0.75 }] },
+    { "id": "far_optics", "slot": "eyes", "price": 70, "load": 2, "humanity": 4, "name": { "fr": "Optique longue portée", "en": "Long range optics" }, "help": { "fr": "Agit de plus loin.", "en": "Acts from further away." },
+      "effects": [{ "type": "modifier", "param": "player.reach", "add": 1.5 }] },
+    { "id": "chrome_skin", "slot": "skin", "price": 140, "load": 3, "humanity": 8, "name": { "fr": "Peau chromée", "en": "Chrome skin" }, "help": { "fr": "Chaque service marque les esprits.", "en": "Every service makes an impression." },
+      "effects": [{ "type": "modifier", "param": "reputation.served", "mult": 1.35 }] },
+    { "id": "synapse_boost", "slot": "nerves", "price": 220, "load": 8, "humanity": 14, "name": { "fr": "Accélérateur synaptique", "en": "Synaptic booster" }, "help": { "fr": "Le monde ralentit, pas vous.", "en": "The world slows down, you do not." },
+      "active": { "cooldown": 45, "effects": [{ "type": "modifier", "param": "guests.impatience", "mult": 0.2, "duration": 9, "scope": "all" }, { "type": "modifier", "param": "player.move_speed", "mult": 1.4, "duration": 9 }] } },
+    { "id": "cleaning_drones", "slot": "back", "price": 150, "load": 5, "humanity": 5, "name": { "fr": "Drones nettoyeurs", "en": "Cleaning drones" }, "help": { "fr": "Nettoient les places alentour.", "en": "Clean the seats around." },
+      "active": { "cooldown": 20, "effects": [{ "type": "clean", "radius": 10 }] } },
+    { "id": "catering_module", "slot": "brain", "price": 260, "load": 9, "humanity": 12, "name": { "fr": "Module traiteur", "en": "Catering module" }, "help": { "fr": "Sert trois clients à distance.", "en": "Serves three guests remotely." },
+      "active": { "cooldown": 60, "effects": [{ "type": "serve", "count": 3 }] } }
+  ]
+}

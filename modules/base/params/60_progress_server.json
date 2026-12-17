@@ -1,0 +1,25 @@
+{
+  "category": { "fr": "Progression et serveur", "en": "Progression and server" },
+  "params": [
+    { "key": "xp.multiplier", "type": "number", "default": 1, "min": 0, "max": 1000, "step": 0.1,
+      "label": { "fr": "Expérience (×)", "en": "Experience (×)" }, "help": { "fr": "0 = les personnages ne progressent pas.", "en": "0 = characters never progress." } },
+    { "key": "xp.first_level", "type": "number", "default": 40, "min": 1, "max": 1000000, "step": 5,
+      "label": { "fr": "Expérience pour le niveau 2", "en": "Experience for level 2" }, "help": { "fr": "", "en": "" } },
+    { "key": "xp.growth", "type": "number", "default": 1.22, "min": 1, "max": 5, "step": 0.01,
+      "label": { "fr": "Difficulté des niveaux suivants (×)", "en": "Cost of the next levels (×)" }, "help": { "fr": "1 = tous les niveaux coûtent pareil.", "en": "1 = every level costs the same." } },
+    { "key": "xp.max_level", "type": "integer", "default": 25, "min": 1, "max": 1000,
+      "label": { "fr": "Niveau maximum", "en": "Highest level" }, "help": { "fr": "", "en": "" } },
+    { "key": "server.max_players", "type": "integer", "default": 16, "min": 1, "max": 1000,
+      "label": { "fr": "Joueurs au maximum", "en": "Most players" }, "help": { "fr": "Les suivants sont refusés.", "en": "The next ones are refused." } },
+    { "key": "server.tick_rate", "type": "integer", "default": 20, "min": 5, "max": 120, "unit": "Hz", "restart": true,
+      "label": { "fr": "Calculs par seconde", "en": "Updates per second" }, "help": { "fr": "Plus haut : plus fluide, mais plus lourd pour le serveur et le réseau.", "en": "Higher: smoother, but heavier for the server and the network." } },
+    { "key": "server.speed_tolerance", "type": "number", "default": 1.5, "min": 1, "max": 100, "step": 0.1,
+      "label": { "fr": "Tolérance anti-triche", "en": "Anti-cheat tolerance" }, "help": { "fr": "Un joueur plus rapide que cela est ramené en arrière.", "en": "A player faster than this is moved back." } },
+    { "key": "server.chat", "type": "bool", "default": true,
+      "label": { "fr": "Discussion entre joueurs", "en": "Chat between players" }, "help": { "fr": "", "en": "" } },
+    { "key": "server.pause_if_empty", "type": "bool", "default": true,
+      "label": { "fr": "Pause quand personne ne joue", "en": "Pause when nobody plays" }, "help": { "fr": "Le loyer attend votre retour.", "en": "The rent waits for you." } },
+    { "key": "server.autosave", "type": "number", "default": 60, "min": 0, "max": 86400, "step": 10, "unit": "s",
+      "label": { "fr": "Sauvegarde automatique", "en": "Automatic save" }, "help": { "fr": "0 = seulement à l'arrêt du serveur.", "en": "0 = only when the server stops." } }
+  ]
+}

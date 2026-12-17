@@ -1,0 +1,31 @@
+{
+  "category": { "fr": "Employés et expérience", "en": "Staff and experience" },
+  "params": [
+    { "key": "staff.start", "type": "integer", "default": 0, "min": 0, "max": 20, "restart": true,
+      "label": { "fr": "Employés au départ", "en": "Staff at the start" }, "help": { "fr": "Ils servent et nettoient seuls.", "en": "They serve and clean on their own." } },
+    { "key": "staff.max", "type": "integer", "default": 4, "min": 0, "max": 50,
+      "label": { "fr": "Employés au maximum", "en": "Most staff" }, "help": { "fr": "0 = les joueurs se débrouillent.", "en": "0 = players are on their own." } },
+    { "key": "staff.hire_cost", "type": "number", "default": 70, "min": 0, "max": 100000, "step": 5,
+      "label": { "fr": "Prix d'une embauche", "en": "Hiring cost" }, "help": { "fr": "Payé une seule fois.", "en": "Paid once." } },
+    { "key": "staff.hire_cost_growth", "type": "number", "default": 1.5, "min": 1, "max": 10, "step": 0.1,
+      "label": { "fr": "Hausse du prix d'embauche", "en": "Hiring cost growth" }, "help": { "fr": "Multiplie le prix pour chaque employé déjà présent.", "en": "Multiplies the cost for each employee already here." } },
+    { "key": "staff.wage", "type": "number", "default": 10, "min": 0, "max": 10000, "step": 1,
+      "label": { "fr": "Salaire par jour", "en": "Daily wage" }, "help": { "fr": "Payé à la fermeture.", "en": "Paid at closing time." } },
+    { "key": "staff.speed", "type": "number", "default": 1.9, "min": 0.2, "max": 15, "step": 0.1, "unit": "m/s",
+      "label": { "fr": "Vitesse", "en": "Speed" }, "help": { "fr": "Vitesse de marche des employés.", "en": "Walking speed of the staff." } },
+    { "key": "staff.think_time", "type": "number", "default": 0.5, "min": 0, "max": 30, "step": 0.1, "unit": "s",
+      "label": { "fr": "Temps de réaction", "en": "Reaction time" }, "help": { "fr": "Pause entre deux tâches.", "en": "Pause between two tasks." } },
+    { "key": "staff.serves", "type": "bool", "default": true,
+      "label": { "fr": "Les employés servent", "en": "Staff serve guests" }, "help": { "fr": "", "en": "" } },
+    { "key": "staff.cleans", "type": "bool", "default": true,
+      "label": { "fr": "Les employés nettoient", "en": "Staff clean tables" }, "help": { "fr": "", "en": "" } },
+    { "key": "xp.serve", "type": "number", "default": 10, "min": 0, "max": 100000, "step": 1,
+      "label": { "fr": "Expérience : servir", "en": "Experience: serving" }, "help": { "fr": "Entre la moitié et la totalité, selon la rapidité.", "en": "Between half and all of it, depending on speed." } },
+    { "key": "xp.prepare", "type": "number", "default": 2, "min": 0, "max": 100000, "step": 1,
+      "label": { "fr": "Expérience : préparer", "en": "Experience: preparing" }, "help": { "fr": "Par plat pris à un poste.", "en": "Per dish taken from a station." } },
+    { "key": "xp.clean", "type": "number", "default": 4, "min": 0, "max": 100000, "step": 1,
+      "label": { "fr": "Expérience : nettoyer", "en": "Experience: cleaning" }, "help": { "fr": "Par place nettoyée.", "en": "Per seat cleaned." } },
+    { "key": "xp.day", "type": "number", "default": 30, "min": 0, "max": 100000, "step": 5,
+      "label": { "fr": "Expérience : finir une journée", "en": "Experience: finishing a day" }, "help": { "fr": "Pour chaque joueur présent à la fermeture.", "en": "For every player present at closing time." } }
+  ]
+}

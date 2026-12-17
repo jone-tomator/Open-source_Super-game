@@ -1,0 +1,20 @@
+{
+  "category": { "fr": "RPG : implants", "en": "RPG: implants" },
+  "params": [
+    { "key": "implants.allow_reset", "type": "bool", "default": true, "label": { "fr": "Redistribuer les points", "en": "Redistribute points" }, "help": { "fr": "Les implants posés restent en place.", "en": "Installed implants stay in place." } },
+    { "key": "implants.attribute_start", "type": "integer", "default": 3, "min": 0, "max": 100, "label": { "fr": "Attributs au départ", "en": "Starting attributes" } },
+    { "key": "implants.attribute_max", "type": "integer", "default": 20, "min": 1, "max": 1000, "label": { "fr": "Attribut maximum", "en": "Highest attribute" } },
+    { "key": "implants.attribute_points", "type": "integer", "default": 3, "min": 0, "max": 1000, "label": { "fr": "Points d'attribut au départ", "en": "Attribute points at the start" } },
+    { "key": "implants.attribute_points_per_level", "type": "number", "default": 1, "min": 0, "max": 100, "step": 0.5, "label": { "fr": "Points d'attribut par niveau", "en": "Attribute points per level" } },
+    { "key": "implants.perk_points_per_level", "type": "number", "default": 1, "min": 0, "max": 100, "step": 0.5, "label": { "fr": "Points de talent par niveau", "en": "Perk points per level" } },
+    { "key": "implants.capacity", "type": "number", "default": 9, "min": 0, "max": 10000, "step": 1, "label": { "fr": "Charge supportée au départ", "en": "Starting capacity" }, "help": { "fr": "Chaque implant pèse sur le corps.", "en": "Every implant weighs on the body." } },
+    { "key": "implants.capacity_per_level", "type": "number", "default": 1.5, "min": 0, "max": 100, "step": 0.5, "label": { "fr": "Charge supportée par niveau", "en": "Capacity per level" } },
+    { "key": "implants.price", "type": "number", "default": 1, "min": 0, "max": 100, "step": 0.1, "label": { "fr": "Prix des implants (×)", "en": "Implant prices (×)" } },
+    { "key": "implants.refund", "type": "number", "default": 0.5, "min": 0, "max": 1, "step": 0.05, "label": { "fr": "Part rendue au retrait", "en": "Share refunded on removal" } },
+    { "key": "implants.humanity", "type": "number", "default": 50, "min": 1, "max": 10000, "step": 5, "label": { "fr": "Humanité", "en": "Humanity" }, "help": { "fr": "Chaque implant en retire un peu, jusqu'à son retrait.", "en": "Each implant takes some away until it is removed." } },
+    { "key": "implants.humanity_cost", "type": "number", "default": 1, "min": 0, "max": 100, "step": 0.1, "label": { "fr": "Humanité perdue par implant (×)", "en": "Humanity lost per implant (×)" }, "help": { "fr": "0 : le chrome est sans conséquence.", "en": "0: chrome has no consequence." } },
+    { "key": "implants.humanity_tip_penalty", "type": "number", "default": 0.7, "min": 0, "max": 1, "step": 0.05, "label": { "fr": "Pourboires perdus sans humanité", "en": "Tips lost without humanity" }, "help": { "fr": "Les clients se méfient d'une machine.", "en": "Guests do not trust a machine." } },
+    { "key": "implants.cooldown", "type": "number", "default": 1, "min": 0, "max": 10, "step": 0.05, "label": { "fr": "Temps de recharge (×)", "en": "Cooldowns (×)" } },
+    { "key": "implants.power", "type": "number", "default": 1, "min": 0, "max": 20, "step": 0.1, "label": { "fr": "Puissance des talents et implants (×)", "en": "Perk and implant power (×)" } }
+  ]
+}

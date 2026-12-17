@@ -1,0 +1,39 @@
+{
+  "name": { "fr": "Médiéval chaleureux", "en": "Cosy medieval" },
+
+  "ui": { "panel": "#1f150e", "row": "#2e2016", "accent": "#e8a33d", "text": "#f6ead6", "muted": "#bda88a", "good": "#93c96b", "bad": "#e0604a" },
+
+  // "style" selects the pattern drawn by clients/godot/shaders/surface.gdshader:
+  // planks, plaster, stone, shingles, grass, cobble, tiles, panels, concrete, asphalt, windows.
+  "floor": { "style": "planks", "color": "#7a5232", "color2": "#4f3320", "rough": 0.62 },
+  "wall": { "style": "plaster", "color": "#b9a27f", "color2": "#8f7a5c", "rough": 0.95 },
+  "wall_base": { "style": "stone", "color": "#8a8175", "color2": "#57504a", "rough": 0.9 },
+  "ceiling": { "style": "planks", "color": "#4a3120", "color2": "#33211a", "rough": 0.9 },
+  "roof": { "style": "shingles", "color": "#6e3a2c", "color2": "#4a2620", "rough": 0.9 },
+  "ground": { "style": "grass", "color": "#4a6b33", "color2": "#33502a", "rough": 1.0 },
+  "path": { "style": "cobble", "color": "#8b857a", "color2": "#565049", "rough": 0.85 },
+  "wood": { "style": "planks", "color": "#7d5230", "color2": "#573620", "rough": 0.55 },
+  "dark_wood": { "style": "planks", "color": "#48301f", "color2": "#301f15", "rough": 0.7 },
+  "roof_shape": "gable",
+  "models": "rustic",
+  "weather": "none",
+  "metal": "#9a9da3",
+  "cloth": ["#8a2f2b", "#b8862f"],
+  "leaves": ["#3f6b34", "#54803a", "#2f5a30"],
+  "tree": "round",
+
+  "fire": "#ff9440",
+  "lamp": "#ffc890",
+  "lamp_energy": 3.0,
+  "window": "#ffcf8a",
+  "strips": [],
+  "station_glow": 0.0,
+  "fog": { "color": "#3a2a1c", "density": 0.012 },
+
+  // Sky and light at noon, dusk and night. Clients blend between them with the hour.
+  "sky": {
+    "day": { "top": "#4f8fd0", "horizon": "#c9dcec", "sun": "#fff0d8", "energy": 1.3, "ambient": "#a9b8c8", "ambient_energy": 0.9 },
+    "dusk": { "top": "#33406e", "horizon": "#f0935a", "sun": "#ff9a5a", "energy": 0.9, "ambient": "#a39090", "ambient_energy": 0.9 },
+    "night": { "top": "#0a1028", "horizon": "#1c2848", "sun": "#8fa8e0", "energy": 0.25, "ambient": "#6a7090", "ambient_energy": 0.75 }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "category": { "fr": "Économie : marché", "en": "Economy: market" },
+  "params": [
+    { "key": "market.sale_drop", "type": "number", "default": 0.035, "min": 0, "max": 0.9, "step": 0.005,
+      "label": { "fr": "Baisse par vente", "en": "Drop per sale" }, "help": { "fr": "0,035 : chaque vente fait perdre 3,5 % à ce plat.", "en": "0.035: each sale lowers the price of that dish by 3.5%." } },
+    { "key": "market.recovery", "type": "number", "default": 0.012, "min": 0, "max": 1, "step": 0.001, "unit": "/s",
+      "label": { "fr": "Retour vers le cours du jour", "en": "Return to the price of the day" }, "help": { "fr": "Part de l'écart rattrapée chaque seconde.", "en": "Share of the gap closed every second." } },
+    { "key": "market.volatility", "type": "number", "default": 0.3, "min": 0, "max": 5, "step": 0.05,
+      "label": { "fr": "Écart entre les jours", "en": "Gap between days" }, "help": { "fr": "0,3 : le cours du jour va de −30 % à +30 %.", "en": "0.3: the price of the day goes from −30% to +30%." } },
+    { "key": "market.min", "type": "number", "default": 0.4, "min": 0, "max": 1, "step": 0.05, "label": { "fr": "Prix plancher (×)", "en": "Lowest price (×)" } },
+    { "key": "market.max", "type": "number", "default": 2, "min": 1, "max": 50, "step": 0.1, "label": { "fr": "Prix plafond (×)", "en": "Highest price (×)" } }
+  ]
+}

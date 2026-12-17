@@ -1,0 +1,33 @@
+{
+  "category": { "fr": "Argent, cuisine et réputation", "en": "Money, kitchen and reputation" },
+  "params": [
+    { "key": "economy.start_gold", "type": "number", "default": 60, "min": 0, "max": 1000000, "step": 10, "restart": true,
+      "label": { "fr": "Or au départ", "en": "Starting gold" }, "help": { "fr": "Partagé par tous les joueurs.", "en": "Shared by all players." } },
+    { "key": "economy.price", "type": "number", "default": 1, "min": 0, "max": 20, "step": 0.05,
+      "label": { "fr": "Prix de la carte (×)", "en": "Menu prices (×)" }, "help": { "fr": "Multiplie tous les prix de vente.", "en": "Multiplies every selling price." } },
+    { "key": "economy.ingredient_cost", "type": "number", "default": 1, "min": 0, "max": 20, "step": 0.05,
+      "label": { "fr": "Prix des ingrédients (×)", "en": "Ingredient prices (×)" }, "help": { "fr": "Payés au début de la préparation.", "en": "Paid when the preparation starts." } },
+    { "key": "economy.rent", "type": "number", "default": 15, "min": 0, "max": 100000, "step": 5,
+      "label": { "fr": "Loyer par jour", "en": "Rent per day" }, "help": { "fr": "0 = les murs sont à vous.", "en": "0 = you own the place." } },
+    { "key": "economy.rent_growth", "type": "number", "default": 1.08, "min": 1, "max": 3, "step": 0.01,
+      "label": { "fr": "Hausse du loyer par jour", "en": "Daily rent growth" }, "help": { "fr": "1 = loyer stable.", "en": "1 = stable rent." } },
+    { "key": "economy.debt_limit", "type": "number", "default": 40, "min": 0, "max": 100000, "step": 10,
+      "label": { "fr": "Découvert autorisé", "en": "Allowed debt" }, "help": { "fr": "Au-delà, c'est la faillite en fin de journée.", "en": "Beyond it, bankruptcy at the end of the day." } },
+    { "key": "stations.prep_time", "type": "number", "default": 1, "min": 0.02, "max": 20, "step": 0.05,
+      "label": { "fr": "Temps de préparation (×)", "en": "Preparation time (×)" }, "help": { "fr": "Multiplie le temps propre à chaque plat.", "en": "Multiplies the time of each dish." } },
+    { "key": "stations.portions", "type": "integer", "default": 1, "min": 1, "max": 20,
+      "label": { "fr": "Portions par préparation", "en": "Portions per preparation" }, "help": { "fr": "Les portions en trop restent au poste.", "en": "Extra portions stay at the station." } },
+    { "key": "stations.auto_take", "type": "bool", "default": true,
+      "label": { "fr": "Prendre le plat dès qu'il est prêt", "en": "Take the dish as soon as it is ready" }, "help": { "fr": "Si le joueur est resté près du poste.", "en": "If the player stayed near the station." } },
+    { "key": "reputation.start", "type": "number", "default": 10, "min": 0, "max": 100, "step": 1, "restart": true,
+      "label": { "fr": "Réputation au départ", "en": "Starting reputation" }, "help": { "fr": "De 0 à 100. Attire plus de monde et une clientèle plus riche.", "en": "From 0 to 100. Brings more and richer guests." } },
+    { "key": "reputation.served", "type": "number", "default": 1.2, "min": 0, "max": 50, "step": 0.1,
+      "label": { "fr": "Gain par client servi", "en": "Gain per guest served" }, "help": { "fr": "Plein gain pour un service instantané.", "en": "Full gain for an instant service." } },
+    { "key": "reputation.angry", "type": "number", "default": 3, "min": 0, "max": 50, "step": 0.1,
+      "label": { "fr": "Perte par client fâché", "en": "Loss per angry guest" }, "help": { "fr": "Quand la patience tombe à zéro.", "en": "When patience reaches zero." } },
+    { "key": "reputation.turned_away", "type": "number", "default": 0.3, "min": 0, "max": 50, "step": 0.1,
+      "label": { "fr": "Perte par client refusé", "en": "Loss per guest turned away" }, "help": { "fr": "Quand il n'y a plus de place.", "en": "When there is no room left." } },
+    { "key": "reputation.cleaned", "type": "number", "default": 0.1, "min": 0, "max": 50, "step": 0.05,
+      "label": { "fr": "Gain par table nettoyée", "en": "Gain per table cleaned" }, "help": { "fr": "Une salle propre se remarque.", "en": "People notice a clean room." } }
+  ]
+}

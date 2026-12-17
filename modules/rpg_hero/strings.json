@@ -1,0 +1,23 @@
+{
+  "hero.title": { "fr": "Héros", "en": "Hero" },
+  "hero.choose": { "fr": "Choisissez un héros", "en": "Choose a hero" },
+  "hero.choose_help": { "fr": "Trois attributs, trois capacités et une ultime.", "en": "Three attributes, three abilities and an ultimate." },
+  "hero.pick": { "fr": "Choisir", "en": "Pick" },
+  "hero.attributes": { "fr": "Attributs", "en": "Attributes" },
+  "hero.str": { "fr": "Force", "en": "Strength" },
+  "hero.agi": { "fr": "Agilité", "en": "Agility" },
+  "hero.int": { "fr": "Intelligence", "en": "Intelligence" },
+  "hero.str_help": { "fr": "Porter davantage de plats.", "en": "Carry more dishes." },
+  "hero.agi_help": { "fr": "Se déplacer plus vite.", "en": "Move faster." },
+  "hero.int_help": { "fr": "Plus de mana, meilleurs pourboires.", "en": "More mana, better tips." },
+  "hero.abilities": { "fr": "Capacités : {points} point(s) à dépenser", "en": "Abilities: {points} point(s) to spend" },
+  "hero.passive": { "fr": "{help} Passif.", "en": "{help} Passive." },
+  "hero.active": { "fr": "{help} Mana {mana}, recharge {cooldown} s.", "en": "{help} Mana {mana}, cooldown {cooldown} s." },
+  "hero.learn": { "fr": "Apprendre", "en": "Learn" },
+  "hero.change": { "fr": "Changer de héros", "en": "Change hero" },
+  "hero.change_help": { "fr": "Tous les points sont rendus.", "en": "All points are given back." },
+  "hero.level": { "fr": "Niveau {level}", "en": "Level {level}" },
+  "hero.mana": { "fr": "Mana", "en": "Mana" },
+  "hero.no_mana": { "fr": "Pas assez de mana", "en": "Not enough mana" },
+  "hero.points": { "fr": "Points à dépenser (Tab)", "en": "Points to spend (Tab)" }
+}

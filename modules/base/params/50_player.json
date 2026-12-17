@@ -1,0 +1,25 @@
+{
+  "category": { "fr": "Joueur et temps", "en": "Player and time" },
+  "params": [
+    { "key": "player.move_speed", "type": "number", "default": 4, "min": 0.5, "max": 30, "step": 0.1, "unit": "m/s",
+      "label": { "fr": "Vitesse de marche", "en": "Walking speed" }, "help": { "fr": "Vitesse de base, avant les pouvoirs.", "en": "Base speed, before abilities." } },
+    { "key": "player.sprint_mult", "type": "number", "default": 1.55, "min": 1, "max": 5, "step": 0.05,
+      "label": { "fr": "Course (×)", "en": "Sprint (×)" }, "help": { "fr": "Multiplie la vitesse de marche.", "en": "Multiplies the walking speed." } },
+    { "key": "player.jump_height", "type": "number", "default": 0.9, "min": 0, "max": 20, "step": 0.1, "unit": "m",
+      "label": { "fr": "Hauteur de saut", "en": "Jump height" }, "help": { "fr": "0 = pas de saut.", "en": "0 = no jump." } },
+    { "key": "player.gravity", "type": "number", "default": 18, "min": 1, "max": 100, "step": 0.5, "unit": "m/s²",
+      "label": { "fr": "Gravité", "en": "Gravity" }, "help": { "fr": "La Terre est à 9,8, mais les jeux paraissent plus vifs avec davantage.", "en": "Earth is 9.8, but games feel snappier with more." } },
+    { "key": "player.eye_height", "type": "number", "default": 1.65, "min": 0.3, "max": 4, "step": 0.05, "unit": "m",
+      "label": { "fr": "Hauteur des yeux", "en": "Eye height" }, "help": { "fr": "Pour jouer un nain ou un géant.", "en": "To play a dwarf or a giant." } },
+    { "key": "player.reach", "type": "number", "default": 2.6, "min": 0.5, "max": 50, "step": 0.1, "unit": "m",
+      "label": { "fr": "Portée des bras", "en": "Reach" }, "help": { "fr": "Distance maximale pour utiliser quelque chose.", "en": "Longest distance to use something." } },
+    { "key": "player.carry_slots", "type": "number", "default": 2, "min": 1, "max": 20, "step": 1,
+      "label": { "fr": "Plats portés à la fois", "en": "Dishes carried at once" }, "help": { "fr": "Arrondi vers le bas après l'effet des pouvoirs.", "en": "Rounded down after the effect of abilities." } },
+    { "key": "time.seconds_per_hour", "type": "number", "default": 30, "min": 0.5, "max": 3600, "step": 1, "unit": "s",
+      "label": { "fr": "Durée d'une heure de jeu", "en": "Length of a game hour" }, "help": { "fr": "30 : une soirée de service dure quatre minutes.", "en": "30: an evening of service lasts four minutes." } },
+    { "key": "time.wake_hour", "type": "number", "default": 15, "min": 0, "max": 23, "step": 0.5, "unit": "h",
+      "label": { "fr": "Heure du réveil", "en": "Wake-up hour" }, "help": { "fr": "Chaque journée commence ici.", "en": "Every day starts here." } },
+    { "key": "time.speed", "type": "number", "default": 1, "min": 0.05, "max": 20, "step": 0.05,
+      "label": { "fr": "Vitesse du jeu (×)", "en": "Game speed (×)" }, "help": { "fr": "Accélère ou ralentit tout, sauf les joueurs.", "en": "Speeds up or slows down everything except players." } }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  // A list such as [1, 2, 3, 4] gives one value per rank. "passive": always active. "ultimate": the fourth key.
+  "heroes": [
+    {
+      "id": "gorm", "name": { "fr": "Gorm le Videur", "en": "Gorm the Bouncer" }, "primary": "str",
+      "help": { "fr": "Porte tout, calme tout le monde, sert la salle entière.", "en": "Carries everything, calms everyone, serves the whole room." },
+      "base": { "str": 24, "agi": 12, "int": 13 }, "gain": { "str": 3.1, "agi": 1.2, "int": 1.5 },
+      "abilities": [
+        { "id": "colossal_tray", "name": { "fr": "Plateau de colosse", "en": "Colossal tray" }, "help": { "fr": "Porte beaucoup plus de plats pendant quelques secondes.", "en": "Carries many more dishes for a few seconds." },
+          "max": 4, "cooldown": [26, 24, 22, 20], "mana": 45, "effects": [{ "type": "modifier", "param": "player.carry_slots", "add": [2, 3, 4, 5], "duration": [12, 14, 16, 18] }] },
+        { "id": "booming_voice", "name": { "fr": "Voix de stentor", "en": "Booming voice" }, "help": { "fr": "« On arrive ! » Rend de la patience à toute la salle.", "en": "\"Coming!\" Gives patience back to the whole room." },
+          "max": 4, "cooldown": [32, 29, 26, 23], "mana": 60, "effects": [{ "type": "calm", "amount": [0.2, 0.3, 0.4, 0.5] }] },
+        { "id": "steel_arms", "name": { "fr": "Bras d'acier", "en": "Arms of steel" }, "help": { "fr": "Prépare plus vite.", "en": "Prepares faster." },
+          "max": 4, "passive": true, "effects": [{ "type": "modifier", "param": "stations.prep_time", "mult": [0.9, 0.8, 0.7, 0.6] }] },
+        { "id": "on_the_house", "name": { "fr": "Tournée générale", "en": "Drinks for everyone" }, "help": { "fr": "Sert immédiatement les clients les plus pressés.", "en": "Serves the most impatient guests at once." },
+          "max": 3, "ultimate": true, "cooldown": [90, 80, 70], "mana": [110, 150, 190], "effects": [{ "type": "serve", "count": [4, 7, 12] }] }
+      ]
+    },
+    {
+      "id": "lise", "name": { "fr": "Lise l'Acrobate", "en": "Lise the Acrobat" }, "primary": "agi",
+      "help": { "fr": "Partout à la fois. Le temps lui-même a du mal à la suivre.", "en": "Everywhere at once. Time itself struggles to keep up." },
+      "base": { "str": 14, "agi": 25, "int": 15 }, "gain": { "str": 1.4, "agi": 3.2, "int": 1.7 },
+      "abilities": [
+        { "id": "dance_step", "name": { "fr": "Pas de danse", "en": "Dance step" }, "help": { "fr": "Accélération soudaine.", "en": "Sudden burst of speed." },
+          "max": 4, "cooldown": [15, 13, 11, 9], "mana": 35, "effects": [{ "type": "modifier", "param": "player.move_speed", "mult": [1.3, 1.4, 1.5, 1.65], "duration": 6 }] },
+        { "id": "quick_wipe", "name": { "fr": "Coup de torchon", "en": "Quick wipe" }, "help": { "fr": "Nettoie toutes les places alentour.", "en": "Cleans every seat around." },
+          "max": 4, "cooldown": [18, 16, 14, 12], "mana": 35, "effects": [{ "type": "clean", "radius": [4, 6, 9, 14] }] },
+        { "id": "nimble_hands", "name": { "fr": "Mains lestes", "en": "Nimble hands" }, "help": { "fr": "Attrape et sert de plus loin.", "en": "Grabs and serves from further away." },
+          "max": 4, "passive": true, "effects": [{ "type": "modifier", "param": "player.reach", "add": [0.6, 1.2, 1.8, 2.5] }] },
+        { "id": "frozen_moment", "name": { "fr": "Instant suspendu", "en": "Frozen moment" }, "help": { "fr": "Les clients cessent presque de s'impatienter.", "en": "Guests almost stop losing patience." },
+          "max": 3, "ultimate": true, "cooldown": [80, 70, 60], "mana": [110, 140, 170], "effects": [{ "type": "modifier", "param": "guests.impatience", "mult": [0.3, 0.15, 0], "duration": [10, 13, 16], "scope": "all" }] }
+      ]
+    },
+    {
+      "id": "octave", "name": { "fr": "Octave le Baratineur", "en": "Octave the Smooth Talker" }, "primary": "int",
+      "help": { "fr": "Vend un verre d'eau au prix du champagne.", "en": "Sells water at the price of champagne." },
+      "base": { "str": 13, "agi": 15, "int": 25 }, "gain": { "str": 1.3, "agi": 1.6, "int": 3.2 },
+      "abilities": [
+        { "id": "witty_remark", "name": { "fr": "Bon mot", "en": "Witty remark" }, "help": { "fr": "Gonfle ses pourboires un instant.", "en": "Inflates his tips for a moment." },
+          "max": 4, "cooldown": [24, 22, 20, 18], "mana": 55, "effects": [{ "type": "modifier", "param": "guests.tip", "mult": [1.6, 2, 2.5, 3], "duration": 12 }] },
+        { "id": "town_crier", "name": { "fr": "Crieur public", "en": "Town crier" }, "help": { "fr": "Attire aussitôt de nouveaux groupes.", "en": "Brings new groups right away." },
+          "max": 4, "cooldown": [34, 30, 26, 22], "mana": 60, "effects": [{ "type": "attract", "count": [1, 1, 2, 2] }] },
+        { "id": "flattery", "name": { "fr": "Flatterie", "en": "Flattery" }, "help": { "fr": "Chaque service rapporte plus de réputation.", "en": "Every service gives more reputation." },
+          "max": 4, "passive": true, "effects": [{ "type": "modifier", "param": "reputation.served", "mult": [1.2, 1.4, 1.6, 1.9] }] },
+        { "id": "legendary_night", "name": { "fr": "Nuit légendaire", "en": "Legendary night" }, "help": { "fr": "Les prix s'envolent et personne ne proteste.", "en": "Prices soar and nobody complains." },
+          "max": 3, "ultimate": true, "cooldown": [110, 100, 90], "mana": [130, 170, 210], "effects": [{ "type": "modifier", "param": "economy.price", "mult": [1.5, 2, 2.6], "duration": [15, 18, 21], "scope": "all" }] }
+      ]
+    }
+  ]
+}

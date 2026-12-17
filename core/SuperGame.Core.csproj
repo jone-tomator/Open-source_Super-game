@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    The core knows no game engine and has no dependency at all.
+    Adding a reference to Godot (or to any engine) here is the one thing this project never accepts:
+    it is what protects years of work from an engine change. See docs/fr/01-choix-du-moteur.md.
+  -->
+  <PropertyGroup>
+    <RootNamespace>SuperGame.Core</RootNamespace>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,21 @@
+{
+  "name": { "fr": "Bar Néon", "en": "Neon bar" },
+  "description": {
+    "fr": "Le même jeu dans une mégapole sous la pluie : attributs, talents, implants qui coûtent de l'humanité, et des prix qui bougent.",
+    "en": "The same game in a rainy megacity: attributes, perks, implants that cost humanity, and prices that move."
+  },
+  "order": 3,
+  "extends": "classic",
+  "set": {
+    "rpg.system": "implants",
+    "economy.system": "market",
+    "world.theme": "neon",
+    "tavern.catalog": "neon",
+    "tavern.open_hour": 19,
+    "tavern.close_hour": 28,
+    "time.wake_hour": 17,
+    "economy.rent": 25,
+    "economy.start_gold": 80,
+    "player.move_speed": 4.4
+  }
+}

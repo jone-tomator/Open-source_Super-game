@@ -1,0 +1,36 @@
+{
+  "name": { "fr": "Néon sous la pluie", "en": "Neon in the rain" },
+
+  "ui": { "panel": "#0c0f1c", "row": "#171c30", "accent": "#26e0d2", "text": "#e8f3ff", "muted": "#8d9bbb", "good": "#7dff8a", "bad": "#ff4d6d" },
+
+  "floor": { "style": "tiles", "color": "#23283a", "color2": "#12151f", "rough": 0.18 },
+  "wall": { "style": "panels", "color": "#2c3146", "color2": "#171a28", "rough": 0.55 },
+  "wall_base": { "style": "panels", "color": "#1c2033", "color2": "#0e101a", "rough": 0.4 },
+  "ceiling": { "style": "panels", "color": "#181b29", "color2": "#0d0f18", "rough": 0.7 },
+  "roof": { "style": "panels", "color": "#1a1d2b", "color2": "#0c0e16", "rough": 0.6 },
+  "ground": { "style": "concrete", "color": "#31343f", "color2": "#20222b", "rough": 0.45 },
+  "path": { "style": "asphalt", "color": "#1b1d26", "color2": "#101118", "rough": 0.14 },
+  "wood": { "style": "panels", "color": "#30364f", "color2": "#191d2e", "rough": 0.3 },
+  "dark_wood": { "style": "panels", "color": "#1b1f31", "color2": "#0f121d", "rough": 0.35 },
+  "roof_shape": "flat",
+  "models": "tech",
+  "weather": "rain",
+  "metal": "#7d8699",
+  "cloth": ["#8a1f5e", "#1f4f8a"],
+  "leaves": ["#2b3350", "#343d5f", "#232a43"],
+  "tree": "tower",
+
+  "fire": "#ff3d8b",
+  "lamp": "#7fe9ff",
+  "lamp_energy": 2.4,
+  "window": "#ff5fa8",
+  "strips": ["#26e0d2", "#ff3d8b", "#f2e33a"],
+  "station_glow": 1.6,
+  "fog": { "color": "#2a1f4a", "density": 0.022 },
+
+  "sky": {
+    "day": { "top": "#5c6f92", "horizon": "#a3a8bd", "sun": "#dfe6ff", "energy": 0.8, "ambient": "#8e98b8", "ambient_energy": 0.8 },
+    "dusk": { "top": "#251b45", "horizon": "#c2446f", "sun": "#ff7aa0", "energy": 0.5, "ambient": "#5e4a80", "ambient_energy": 0.7 },
+    "night": { "top": "#06050f", "horizon": "#3a1f5c", "sun": "#6f7fe0", "energy": 0.15, "ambient": "#4a4478", "ambient_energy": 0.9 }
+  }
+}

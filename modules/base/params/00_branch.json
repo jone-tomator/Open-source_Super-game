@@ -1,0 +1,23 @@
+{
+  "category": { "fr": "Branche du jeu", "en": "Game branch" },
+  "params": [
+    { "key": "rpg.system", "type": "choice", "slot": "rpg", "default": "none",
+      "label": { "fr": "Système RPG", "en": "RPG system" },
+      "help": { "fr": "Peut être changé en pleine partie : l'expérience est conservée.", "en": "Can be changed while playing: experience is kept." } },
+    { "key": "economy.system", "type": "choice", "slot": "economy", "default": "none",
+      "label": { "fr": "Système économique", "en": "Economy system" },
+      "help": { "fr": "« Aucun » : les prix de la carte ne bougent jamais.", "en": "\"None\": menu prices never move." } },
+    { "key": "world.activity", "type": "choice", "slot": "activity", "default": "tavern",
+      "label": { "fr": "Activité principale", "en": "Main activity" },
+      "help": { "fr": "La taverne est un module comme les autres : une ferme ou un vaisseau peuvent la remplacer.", "en": "The tavern is a module like any other: a farm or a spaceship can replace it." } },
+    { "key": "world.theme", "type": "choice", "pack": "themes", "default": "medieval",
+      "label": { "fr": "Ambiance visuelle", "en": "Visual theme" },
+      "help": { "fr": "Couleurs, matières, lumières. N'a aucun effet sur les règles.", "en": "Colours, materials, lights. No effect on the rules." } },
+    { "key": "world.zone", "type": "choice", "pack": "zones", "default": "tavern", "restart": true,
+      "label": { "fr": "Carte", "en": "Map" },
+      "help": { "fr": "Les cartes sont de simples fichiers texte, dans modules/*/zones.", "en": "Maps are plain text files, in modules/*/zones." } },
+    { "key": "world.seed", "type": "integer", "default": 0, "min": 0, "max": 2147483647, "restart": true,
+      "label": { "fr": "Graine du hasard", "en": "Random seed" },
+      "help": { "fr": "0 = différente à chaque partie. La même graine rejoue la même partie.", "en": "0 = different every game. The same seed replays the same game." } }
+  ]
+}
