@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  rules:
+    name: Rules, ${{ matrix.os }}, .NET ${{ matrix.dotnet }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, dotnet: "10.0" }
+          - { os: windows-latest, dotnet: "10.0" }
+          - { os: ubuntu-latest, dotnet: "8.0" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: ${{ matrix.dotnet }}.x
+      - name: Use this version even when a newer one is installed
+        shell: bash
+        run: dotnet new globaljson --sdk-version "${{ matrix.dotnet }}.100" --roll-forward latestFeature
+      - run: dotnet build
+      - name: Tests
+        run: dotnet run --no-build --project tests
+      - name: Content
+        run: dotnet run --no-build --project server -- --check
+
+  client:
+    name: Godot client
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet build
+      - name: Play every branch without a screen
+        run: GODOT=$(tools/get-godot.sh) tests/client.sh

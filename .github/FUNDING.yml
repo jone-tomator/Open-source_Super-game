@@ -1,0 +1,8 @@
+# The "Sponsor" button of the repository. Why these platforms: docs/fr/03-dons.md
+#
+# A line must only be uncommented once the account exists AND belongs to the project:
+# otherwise somebody else could take the name and receive the donations.
+#
+# open_collective: name-of-the-collective
+# liberapay: name-of-the-account
+# github: [name-of-the-account]

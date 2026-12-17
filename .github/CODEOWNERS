@@ -1,0 +1,5 @@
+# Who looks after what. The people of the last line that matches are asked to review a change.
+# Whoever creates a module or a branch becomes its first maintainer: add your line in the same pull request, for example
+#
+#   /modules/pirates/  @your-name
+#   /profiles/pirates.json  @your-name

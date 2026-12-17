@@ -1,0 +1,29 @@
+name: An idea · Une idée
+description: A branch, a system, a kind of guest… · Une branche, un système, une clientèle…
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would be fun? · Qu'est-ce qui serait amusant ?
+      description: Describe what the player does, not only what exists. · Décrivez ce que fait le joueur, pas seulement ce qui existe.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where would it live? · Où vivrait-elle ?
+      options:
+        - A new branch · Une nouvelle branche
+        - A module that other branches can use · Un module utilisable par d'autres branches
+        - Every branch · Toutes les branches
+        - I do not know · Je ne sais pas
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who builds it? · Qui la réalise ?
+      description: An idea that somebody is ready to build goes first. · Une idée que quelqu'un veut réaliser passe devant.
+      options:
+        - I do, and I can start alone · Moi, et je peux commencer seul
+        - I do, with a little help · Moi, avec un peu d'aide
+        - Somebody else · Quelqu'un d'autre

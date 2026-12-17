@@ -1,0 +1,7 @@
+# The rules have no dependency to update. Only the tools of GitHub do.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

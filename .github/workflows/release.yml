@@ -1,0 +1,48 @@
+name: Release
+
+# A tag such as v0.1.0 prepares a draft on the releases page: somebody reads it, then publishes it.
+# Started by hand, it only builds the files, to try them.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+      - name: Version
+        run: |
+          if [ "$GITHUB_REF_TYPE" = tag ]; then version=${GITHUB_REF_NAME#v}; else version=0.0.0-dev; fi
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+      - name: Build the downloadable versions
+        run: GODOT=$(tools/get-godot.sh --templates) tools/package.sh "$VERSION"
+        env:
+          PROJECT_URL: ${{ github.server_url }}/${{ github.repository }}
+      - name: Play every branch with the Linux version
+        run: |
+          mkdir elsewhere && tar -C elsewhere -xzf artifacts/package/*-linux.tar.gz
+          GAME=$(ls "$PWD"/elsewhere/*/SuperGame.x86_64) tests/client.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          name: packages
+          path: |
+            artifacts/package/*.zip
+            artifacts/package/*.tar.gz
+          compression-level: 0
+          retention-days: 7
+      - name: Draft of the release
+        if: github.ref_type == 'tag'
+        run: gh release create "$GITHUB_REF_NAME" --draft --generate-notes artifacts/package/*.zip artifacts/package/*.tar.gz
+        env:
+          GH_TOKEN: ${{ github.token }}

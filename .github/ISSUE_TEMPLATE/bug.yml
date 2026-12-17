@@ -1,0 +1,31 @@
+name: Something is broken · Un problème
+description: The game does not do what it should. · Le jeu ne fait pas ce qu'il devrait.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? · Que s'est-il passé ?
+      description: And what did you expect? A picture helps. · Et qu'attendiez-vous ? Une image aide.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How can we see it too? · Comment le voir aussi ?
+      placeholder: |
+        1. Play the branch…
+        2. Open…
+  - type: input
+    id: where
+    attributes:
+      label: Branch, version and computer · Branche, version et ordinateur
+      placeholder: Neon bar, 0.1.0, Windows 11, GTX 1650
+  - type: textarea
+    id: messages
+    attributes:
+      label: Messages
+      description: |
+        If the game stopped, the last lines of its journal. · Si le jeu s'est arrêté, les dernières lignes de son journal.
+        Windows: `%APPDATA%\Godot\app_userdata\Open-source Super-game\logs` · Linux: `~/.local/share/godot/app_userdata/Open-source Super-game/logs`
+      render: text
