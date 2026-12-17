@@ -1,0 +1,32 @@
+[
+  {"file": "Menu and credits", "menu": true, "branch": "classic", "wait": 0.2, "do": [
+    {"wait": 0.5}, {"expect": "Tavern of heroes"},
+    {"click": "Credits and licences", "wait": 0.5}, {"expect": "Drawn with Godot Engine"}, {"click": "Close", "wait": 0.3}]},
+
+  {"file": "Settings of the next game", "wait": 0.2, "do": [
+    {"click": "Settings", "wait": 0.5}, {"click": "Guests", "wait": 0.3}, {"expect": "Patience"},
+    {"choose": "guests.patience", "value": 120, "wait": 0.3}, {"expect": "Make it a branch"}, {"click": "Close", "wait": 0.3}]},
+
+  {"file": "Classic tavern: a few steps, the ledger, the pause menu, and back to the same game", "play": "classic", "wait": 0.2,
+   "set": {"time.wake_hour": 17.5, "guests.arrival_interval": 2, "economy.start_gold": 2000}, "do": [
+    {"wait": 1}, {"key": "W", "for": 0.3}, {"key": "D", "for": 0.3}, {"key": "G", "wait": 0.6}, {"expect": "Ale"}, {"key": "Escape", "wait": 0.2},
+    {"act": "tavern.open", "wait": 5},
+    {"from": [6.5, 0, 4.6], "pitch": -20, "use": true, "wait": 4}, {"use": true, "wait": 0.4}, {"key": "Q"},
+    {"key": "Escape", "wait": 0.3}, {"click": "Settings", "wait": 0.5}, {"click": "Guests", "wait": 0.3}, {"expect": "Patience"}, {"click": "Close", "wait": 0.2}, {"click": "Main menu", "wait": 3},
+    {"expect": "Continue"}, {"click": "Continue", "wait": 4}, {"key": "Escape", "wait": 0.3}, {"expect": "Resume"}, {"click": "Resume", "wait": 0.2}]},
+
+  {"file": "Tavern of heroes: choose a hero, learn, cast", "play": "hero", "wait": 0.2, "do": [
+    {"wait": 1}, {"key": "Tab", "wait": 0.6}, {"expect": "Choose a hero"}, {"click": "Pick", "wait": 0.5}, {"click": "Learn", "wait": 0.5}, {"key": "Tab", "wait": 0.3},
+    {"key": "1", "wait": 0.5}, {"key": "2", "wait": 0.5}, {"key": "3", "wait": 0.5}]},
+
+  {"file": "The same game becomes a neon bar with implants", "wait": 0.2, "do": [
+    {"choose world": "rpg.system", "value": "implants"}, {"choose world": "world.theme", "value": "neon"}, {"choose world": "economy.system", "value": "market", "wait": 1.5},
+    {"key": "Tab", "wait": 0.6}, {"expect": "Reflexes"}, {"key": "Escape", "wait": 0.2}]},
+
+  {"file": "Neon bar", "play": "neon", "wait": 0.2, "set": {"time.wake_hour": 17.5, "guests.arrival_interval": 2}, "do": [
+    {"wait": 1}, {"act": "tavern.open", "wait": 6}, {"key": "Tab", "wait": 0.6}, {"expect": "Reflexes"}, {"key": "Tab", "wait": 0.3}, {"key": "G", "wait": 0.5}, {"key": "G", "wait": 0.3}]},
+
+  {"file": "Quiet tavern", "play": "zen", "wait": 3},
+
+  {"file": "Rush hour", "play": "hardcore", "wait": 3}
+]
