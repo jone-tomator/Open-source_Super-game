@@ -68,7 +68,8 @@ public static class Settings
     {
         string[] Sources(string folder, string pattern) => Directory.Exists(Path.Combine(Game.Root, folder))
             ? [.. Directory.GetFiles(Path.Combine(Game.Root, folder), pattern, SearchOption.AllDirectories).Select(File.ReadAllText)] : [];
-        string rules = string.Join('\n', [.. Sources("core", "*.cs"), .. Sources("modules", "*.cs"), .. Sources("server", "*.cs")]);
+        string[] code = [.. Sources("core", "*.cs"), .. Sources("modules", "*.cs"), .. Sources("server", "*.cs")];
+        string rules = string.Join('\n', code);
         string godot = string.Join('\n', Sources("clients/godot", "*.gd"));
 
         foreach (var p in Game.Data.Params.Where(p => p.Slot == "")) // Slots are found by their "slot" field, not by their name.
