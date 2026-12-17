@@ -1,0 +1,15 @@
+[
+  {"file": "menu.jpg", "branch": "hero", "menu": true, "wait": 3},
+  {"file": "hero.jpg", "join": "127.0.0.1:7801", "wait": 0.6, "from": [11.5, 0, 12.4], "yaw": -38, "pitch": -8,
+   "do": [{"wait": 2}, {"act": "rpg.pick", "arg": "lise"}, {"act": "rpg.learn", "arg": "dance_step", "wait": 0.5},
+          {"from": [14.5, 0, 4.6], "pitch": -20, "use": true, "wait": 7}, {"use": true, "wait": 0.4},
+          {"from": [6.5, 0, 4.6], "pitch": -20, "use": true, "wait": 4}, {"use": true, "wait": 0.4}]},
+  {"file": "hero_panel.jpg", "window": "rpg", "wait": 1},
+  {"file": "neon.jpg", "join": "127.0.0.1:7802", "wait": 0.6, "from": [11.5, 0, 12.4], "yaw": -38, "pitch": -8,
+   "do": [{"wait": 2}, {"act": "rpg.attribute", "arg": "reflex", "wait": 0.5},
+          {"from": [8.5, 0, 4.6], "pitch": -20, "use": true, "wait": 6}, {"use": true, "wait": 0.4}, {"use": true, "wait": 0.4}]},
+  {"file": "neon_panel.jpg", "window": "rpg", "wait": 1},
+  {"file": "neon_street.jpg", "window": "", "from": [21.2, 0, 19.2], "yaw": 33, "pitch": 7, "wait": 1.5},
+  {"file": "settings.jpg", "play": "classic", "window": "settings", "search": "guest", "wait": 1.5,
+   "do": [{"wait": 1}, {"choose world": "guests.group_max", "value": 6, "wait": 0.5}]}
+]
