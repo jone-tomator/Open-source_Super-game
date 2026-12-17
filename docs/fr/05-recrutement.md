@@ -54,7 +54,8 @@ La première version a été écrite par une IA dirigée par un humain. Une part
 Notre ligne :
 
 1. **Le dire d'abord**, dans les premières lignes, pas quand quelqu'un le découvre.
-2. **Dire ce qui le rend acceptable** : code relu, 30 tests, aucune image ni musique générée, et une suite écrite par des gens.
+2. **Dire ce qui le rend acceptable** : des tests à chaque changement, aucune image ni musique générée, et une suite écrite par des gens.
+   Dire aussi ce qui manque : personne d'extérieur n'a encore relu ce code. C'est une première aide à demander.
 3. **Écrire les messages soi-même**, et répondre soi-même. C'est la demande qui revient partout.
 4. **Accepter un refus** sans discuter.
 

@@ -1,6 +1,6 @@
 name: An idea · Une idée
 description: A branch, a system, a kind of guest… · Une branche, un système, une clientèle…
-labels: [idea]
+labels: [enhancement]
 body:
   - type: textarea
     id: idea
